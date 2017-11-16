@@ -1,1 +1,2 @@
 Welcome to the curly wiki!
+http://www.plantuml.com/plantuml/svg/5Sux4i8W403GtbFe0GpX8n2hN6LPbYGE2HbOHe-lLgzzSsEetFTykMq7vXwfrtnTcS_s56BP6W_BnciFlL75SZ0TF63PHRtNyYe2Z0rHUnbJ0YcLHpsYdKORZN6Jr2GglCMa0XeAokhq2CxAXCe1HAzDCi63Hkt8Z8e4VM0_CmtdFpJJ4Nz-0G00
